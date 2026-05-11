@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+numpy
+requests
+opencv-python
+python-multipart
+keras-facenet==0.3.2
+mediapipe==0.10.14
+tensorflow==2.15.0
